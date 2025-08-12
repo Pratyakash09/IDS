@@ -1,0 +1,27 @@
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# Data balancing
+imbalanced-learn
+
+# Machine Learning Models
+xgboost
+lightgbm
+
+# Explainability
+shap
+
+# Dashboard
+streamlit
+plotly
+
+# Real-time capture
+scapy
+
+# Utilities
+joblib
+tqdm
